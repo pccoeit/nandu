@@ -1,0 +1,7 @@
+{
+    "kartik": "pbkdf2:sha256:1000000$EBaCJXjsZXuCQXwr$0a85419df7ba617de345ae5b2f6fc6c8aa445db548c7faddf7b3fe9b6569151e",
+    "None": {
+        "salt": "3557e73e168d7cdd88f2f79b7e9c94b3",
+        "bcrypt": "$2b$12$0r6A0EpFfHLdi/uujsqaCOiW7U2RlBXhkEk6TVix93mXagkrXWt3i"
+    }
+}
